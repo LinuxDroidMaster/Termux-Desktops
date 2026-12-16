@@ -21,10 +21,14 @@
 
 ## 1. Install packages
 You need to install the following packages in Termux: 
+* Vulkan (ZINK):
 ```
-pkg install mesa-zink virglrenderer-mesa-zink vulkan-loader-android virglrenderer-android
+pkg install mesa-zink virglrenderer-mesa-zink vulkan-loader-android
 ```
-
+* OpenGL (VIRGL):
+```
+pkg install angle-android vulkan-loader-android virglrenderer-android virglrenderer-bin
+```
 ## 2. Initialize graphical server in Termux: 
 Before login to proot and use hardware acceleration you need to start the graphical server: 
 
