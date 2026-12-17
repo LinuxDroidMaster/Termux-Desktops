@@ -58,10 +58,11 @@ pd login archlinux
 ```
 * Install the packages needed (if you want it lighter you can just install the first packages `pacman -S plasma-desktop sudo dbus kwin-x11`)
 ```
-pacman -S plasma-desktop sudo dbus kwin-x11 kde-applications kde-graphics kde-utilities konsole thunar
+pacman -S plasma-desktop sudo dbus kde-applications kde-graphics kde-utilities konsole thunar
 ```
 * Add a new user and set a password
 ```
+
 useradd -m -G wheel droidmaster
 passwd droidmaster
 ```
@@ -73,7 +74,13 @@ visudo
 # Paste the following line
 droidmaster ALL=(ALL) ALL
 ```
-
+* install kwin-x11
+```
+git clone https://aur.archlinux.org/kwin-x11.git
+cd kwin-x11
+su droidmaster
+makepkg -si
+```
 ---  
 <br>
 
