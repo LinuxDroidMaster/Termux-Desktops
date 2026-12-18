@@ -56,9 +56,9 @@ pacman -S xfce4
 ```
 pd login archlinux
 ```
-* Install the packages needed (if you want it lighter you can just install the first packages `pacman -S plasma-desktop sudo dbus kwin-x11`)
+* Install the packages needed (if you want it lighter you can just install the first packages `pacman -S plasma-desktop sudo dbus ex-vi-compat base-devel extra-cmake-modules plasma-wayland-protocols wayland-protocols`)
 ```
-pacman -S plasma-desktop sudo dbus kde-applications kde-graphics kde-utilities konsole thunar ex-vi-compat
+pacman -S plasma-desktop sudo dbus ex-vi-compat base-devel extra-cmake-modules plasma-wayland-protocols wayland-protocols kde-applications kde-graphics kde-utilities konsole thunar 
 ```
 * Add a new user and set a password
 ```
@@ -81,7 +81,7 @@ exit
 pd login archlinux -u droidmaster
 git clone https://aur.archlinux.org/kwin-x11.git
 cd kwin-x11
-makepkg -si
+makepkg -i
 ```
 ---  
 <br>
