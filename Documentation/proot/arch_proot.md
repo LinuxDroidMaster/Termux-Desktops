@@ -76,9 +76,11 @@ droidmaster ALL=(ALL) ALL
 ```
 * install kwin-x11
 ```
+
+exit
+pd login archlinux -u droidmaster
 git clone https://aur.archlinux.org/kwin-x11.git
 cd kwin-x11
-su droidmaster
 makepkg -si
 ```
 ---  
