@@ -58,7 +58,7 @@ pd login archlinux
 ```
 * Install the packages needed (if you want it lighter you can just install the first packages `pacman -S plasma-desktop sudo dbus kwin-x11`)
 ```
-pacman -S plasma-desktop sudo dbus kde-applications kde-graphics kde-utilities konsole thunar
+pacman -S plasma-desktop sudo dbus kde-applications kde-graphics kde-utilities konsole thunar ex-vi-compat
 ```
 * Add a new user and set a password
 ```
