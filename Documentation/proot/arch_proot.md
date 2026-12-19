@@ -82,6 +82,10 @@ pd login archlinux -u droidmaster
 git clone https://aur.archlinux.org/kwin-x11.git
 cd kwin-x11
 makepkg -i
+exit
+pd login archlinux
+cd /home/droidmaster/kwin-x11
+pacman -U kwin-x11-6.7.6-1-x86_64.pkg.tar.zst
 ```
 ---  
 <br>
