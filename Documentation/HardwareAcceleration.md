@@ -20,7 +20,11 @@
 🔥[[Video] Hardware Acceleration Part 3 - How to run a full Desktop with Hardware Acceleration](https://youtu.be/OiLXkvFoUJQ?feature=shared)
 
 ## 1. Install packages
-You need to install the following packages in Termux: 
+Add [Termux User Repository](https://github.com/termux-user-repository/tur)
+```
+pkg install tur-repo -y && pkg update
+```
+And then, you need to install the following packages in Termux:
 * Vulkan (ZINK):
 ```
 pkg install mesa-zink virglrenderer-mesa-zink vulkan-loader-android
